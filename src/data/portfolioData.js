@@ -40,7 +40,7 @@ export const personalInfo = {
   },
   summary:
     "Top Fellow in NextLeap Product Manager Fellowship with hands-on experience in user research, product discovery, MVP planning, wireframing, prototyping, and AI-assisted product workflows. Passionate about solving user problems through structured product thinking, experimentation, and intuitive digital experiences.",
-  resumeUrl: "/GAURAV_KUMAR_CV.pdf",
+  resumeUrl: "/Gaurav_Kumar_Resume.pdf",
 };
 
 export const socialLinks = {
@@ -61,7 +61,7 @@ export const heroContent = {
     text: "Contact Me",
     href: "mailto:digitally.gaurav08@gmail.com?subject=Inquiry – Portfolio&body=Hello Gaurav,%0D%0A%0D%0AI came across your portfolio and would like to connect with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,",
   },
-  ctaResume: { text: "Download CV", href: "/GAURAV_KUMAR_CV.pdf" },
+  ctaResume: { text: "Download Resume", href: "/Gaurav_Kumar_Resume.pdf" },
 };
 
 export const aboutContent = {

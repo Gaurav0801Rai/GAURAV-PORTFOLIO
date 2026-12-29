@@ -227,7 +227,7 @@ const Hero = () => {
             {/* Resume Download Button */}
             <a 
               href={heroContent.ctaResume.href}
-              download="GAURAV_KUMAR_CV.pdf"
+              download="Gaurav_Kumar_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 md:px-6 md:py-2 text-xs md:text-base rounded-full bg-transparent border border-white/50 text-white font-semibold hover:bg-white hover:text-black transition-all duration-300 backdrop-blur-md flex items-center gap-2"
